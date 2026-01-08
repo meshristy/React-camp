@@ -1,0 +1,35 @@
+.content-sec {
+  background: url('/leaf.jpg') no-repeat center center;
+  background-size: cover;
+  height: 100vh; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color:skyblue; 
+  text-align: center;
+  padding: 20px;
+}
+
+.content-sec h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+}
+
+.content-sec button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color:black;
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.content-sec button:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+

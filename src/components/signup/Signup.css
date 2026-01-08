@@ -1,0 +1,79 @@
+.signup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background:url('./leaf.jpg');
+   height: 100vh;
+    width: 100%;
+    background-size: cover;     
+    background-position: center;
+}
+
+
+
+.signup h1 {
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 15px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="email"] {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.signup-form input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.signup-form label {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.signup-form button {
+  padding: 10px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.signup-form button:hover {
+  background-color: #0056b3;
+}
+
+.signup h2 {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: white;
+}
+
+.signup h2 a {
+  color: #007bff;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.signup h2 a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar{
+    display:flex;
+    justify-content: space-between;
+     align-items: center;
+      padding: 25px 40px; /* increased padding */
+  height: 80px; 
+    background-color: #0d0128ff;
+     color: white;
+}
+.nav-links{
+      display: flex; 
+    gap:30px;
+    color:white
+
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+.nav-links  a:hover{
+    color:red
+}
+.logo span{
+    color: #2c76a7ff;
+}

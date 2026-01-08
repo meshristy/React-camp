@@ -1,0 +1,48 @@
+.thing-sec {
+    background: url('/nightm.jpg');
+    height: 100vh;
+    width: 100%;
+    background-size: cover;     
+    background-position: center;
+}
+
+.thing-sec h1{
+    color: skyblue;
+     padding-top: 140px;
+  font-size: 4rem;
+  margin: 0 auto;
+  text-align: center;
+
+}
+
+.thing-sec h4 {
+  color: white;
+    padding-top: 50px;
+  font-size: 2.5rem;
+  text-align: center;
+}
+.thing-image {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.thing-image img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid white;
+  transition: transform 0.3s;
+}
+
+.thing-image img:hover {
+  transform: scale(1.05);
+}
+.activity {
+  text-align: center;
+  color: white;
+  font-size: 1rem;
+}

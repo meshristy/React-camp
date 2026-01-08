@@ -1,5 +1,5 @@
 .book-container {
-  background-image: url('/living4.webp'); /* Replace with real image path */
+  background-image: url('/living4.webp'); 
   background-size: cover;
   background-position: center;
   height: 100vh;
@@ -14,7 +14,7 @@
   color: white;
   width: 100%;
   padding: 20px;
-  background: rgba(0, 0, 0, 0.4); /* Optional: semi-transparent overlay */
+  background: rgba(0, 0, 0, 0.4); 
 }
 
 .overlay h1 {

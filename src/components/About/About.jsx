@@ -7,7 +7,7 @@ export const About = () => {
   const navigate = useNavigate();
 
   const handleSignupClick = () => {
-    navigate("/book"); // or "/signup" if that's what you meant
+    navigate("/book"); 
   };
 
   return (

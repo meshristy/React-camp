@@ -1,0 +1,30 @@
+.footer {
+  background: #1f3d2b;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer h2 {
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links span {
+  margin: 0 12px;
+  cursor: pointer;
+  color: #a6e3b3;
+}
+
+.footer-links span:hover {
+  text-decoration: underline;
+}
+
+.copy {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #ccc;
+}

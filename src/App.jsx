@@ -12,32 +12,29 @@ import { Contact } from './components/Contact/Contact'
 import { Signup } from './components/signup/Signup'
 import { Book } from './components/Book/Book';
 
+import Home from './Pages/Home';
+import AboutPage from './Pages/About';
+import ContactPage from './Pages/ContactPage';
+import GalleryPage from './Pages/GallaryPage';
+import ThingsPage from './Pages/Things';
+import { Footer } from './components/Footer/Footer';
 function App() {
-  const [count, setCount] = useState(0)
-
-   return (
+  return (
     <>
-     
+      <Navbar />
+
       <Routes>
-        <Route
-          path="/"
-          element={
-            <>
-             <Navbar />
-              <Hero />
-              <About />
-              <Things />
-              <Image />
-              <Content />
-              <Contact />
-            </>
-          }
-        />
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/things" element={<ThingsPage />} />
+        <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/contact" element={<ContactPage />} />
         <Route path="/signup" element={<Signup />} />
-        <Route path="/book" element={<Book/>}/> 
+        <Route path="/book" element={<Book />} />
       </Routes>
+      <Footer/>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

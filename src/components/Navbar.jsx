@@ -1,13 +1,13 @@
 import React from 'react'
 import './Navbar.css'
-import { NavLink } from 'react-router-dom';  // ✅ REQUIRED
+import { NavLink } from 'react-router-dom'; 
 
 export const Navbar = () => {
   return (
     <div className="navbar">
-        <h2 className="logo"><span>Cookin's</span> Camp</h2>
+      <h2 className="logo"><span>Cookin's</span> Camp</h2>
       <div className="nav-links">
-        <NavLink to="/home">Home</NavLink>
+        <NavLink to="/">Home</NavLink>
         <NavLink to="/about">About</NavLink>
         <NavLink to="/things">Things</NavLink>
         <NavLink to="/gallery">Gallery</NavLink>
